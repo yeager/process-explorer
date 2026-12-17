@@ -9,3 +9,7 @@ dependencies = ["PyGObject>=3.42", "psutil>=5.9"]
 [build-system]
 requires = ["setuptools>=61.0"]
 build-backend = "setuptools.backends._legacy:_Backend"
+
+[tool.setuptools.data-files]
+"share/icons/hicolor/scalable/apps" = ["data/icons/io.github.yeager.ProcessExplorer.svg", "data/icons/process-explorer.svg", "data/icons/se.danielnylander.process-explorer.svg"]
+"share/applications" = ["data/se.danielnylander.process-explorer.desktop", "data/io.github.yeager.ProcessExplorer.desktop"]
