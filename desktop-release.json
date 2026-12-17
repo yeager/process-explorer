@@ -1,0 +1,12 @@
+{
+  "name": "process-explorer",
+  "version": "0.1.5",
+  "module": "process_explorer",
+  "python_path": "src",
+  "entry": "process_explorer.main:main",
+  "icon": "io.github.yeager.ProcessExplorer",
+  "description": "GTK4 process explorer - htop in a GUI",
+  "deb_depends": "gir1.2-adw-1, gir1.2-gtk-4.0, python3 (>= 3.10), python3-gi, python3-psutil",
+  "rpm_depends": "gtk4, libadwaita, python3 >= 3.10, python3-gobject, python3-psutil",
+  "license": "GPL-3.0-or-later"
+}
